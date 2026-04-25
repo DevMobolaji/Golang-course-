@@ -1,9 +1,10 @@
 package main 
 
+import "fmt"
 func main() {
 	var name string = "Golang Channel"
 
-	var channelName = "Golang Channel" //INferred type
+	//var channelNamem string = "Golang Channel" //Inferred type
 
 	//Short variable declaration using :=
 	year := 2024

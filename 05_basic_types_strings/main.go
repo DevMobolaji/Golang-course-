@@ -1,6 +1,9 @@
 package main
 
-import ("fmt", "strings")
+import (
+	"fmt";
+	"strings"
+)
 func main() {
 
 	firstname := "John"
